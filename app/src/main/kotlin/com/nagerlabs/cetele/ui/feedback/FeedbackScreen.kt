@@ -49,7 +49,7 @@ import com.nagerlabs.cetele.ui.design.BrandCard
 import com.nagerlabs.cetele.ui.design.adaptiveContent
 
 /** Alıcı adresi arayüzde hiç gösterilmez; yalnızca e-posta yedeği niyetinin içinde kullanılır. */
-private const val FEEDBACK_RECIPIENT = "ajannager@gmail.com"
+private const val FEEDBACK_RECIPIENT = "nagerlabs@gmail.com"
 
 @Composable
 fun FeedbackScreen(onBack: () -> Unit, modifier: Modifier = Modifier) {

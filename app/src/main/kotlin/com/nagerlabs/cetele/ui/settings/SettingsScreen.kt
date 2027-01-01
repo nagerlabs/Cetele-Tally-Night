@@ -69,7 +69,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.size
 import androidx.compose.ui.draw.clip
 
-const val PRIVACY_POLICY_URL = "https://ajannager-boop.github.io/Cetele-Tally-Night/privacy.html"
+const val PRIVACY_POLICY_URL = "https://nagerlabs.github.io/Cetele-Tally-Night/privacy.html"
 
 class SettingsViewModel(private val repository: SettingsRepository) : ViewModel() {
   val settings: StateFlow<AppSettings> =
